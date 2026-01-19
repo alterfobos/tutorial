@@ -1,4 +1,4 @@
-s = input('Input: \n').strip( )
+s = input('Input: \n').strip()
 parts = s.split()
 if len(parts) != 3:
     raise Exception('throws Exception //т.к. формат математической операции не удовлетворяет '
@@ -11,8 +11,7 @@ b = int(b_str)
 if not (1 <= a <= 10 and 1 <= b <= 10):
     raise Exception('Одно из чисел более заданного диапазона(1-10)')
 if op not in ('+', '-', '*', '/'):
-    raise Exception('throws Exception //т.к. формат математической операции не удовлетворяет '
-                    'заданию - два операнда и один оператор (+, -, /, *)')
+    raise Exception
 if op == '+':
     result = a + b
 elif op == '-':
